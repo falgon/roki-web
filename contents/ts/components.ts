@@ -4,19 +4,17 @@ const setupNavBar = (): void => {
         0,
     );
 
-    if (navbarBurgers.length > 0) {
-        for (const el of navbarBurgers) {
-            el.addEventListener("click", () => {
-                const targetId = (el as HTMLElement).dataset.target;
-                if (targetId) {
-                    const target = document.getElementById(targetId);
-                    if (target) {
-                        el.classList.toggle("is-active");
-                        target.classList.toggle("is-active");
-                    }
+    for (const el of navbarBurgers) {
+        el.addEventListener("click", () => {
+            const targetId = (el as HTMLElement).dataset.target;
+            if (targetId) {
+                const target = document.getElementById(targetId);
+                if (target) {
+                    el.classList.toggle("is-active");
+                    target.classList.toggle("is-active");
                 }
-            });
-        }
+            }
+        });
     }
 };
 
@@ -39,20 +37,18 @@ const setupModal = (): void => {
         });
     }
 
-    if (modalCloses.length > 0) {
-        for (const el of modalCloses) {
-            el.addEventListener("click", () => {
-                for (const modalTarget of modalTargets) {
-                    const targetId = (modalTarget as HTMLElement).dataset.target;
-                    if (targetId) {
-                        const target = document.getElementById(targetId);
-                        if (target) {
-                            target.classList.remove("is-active");
-                        }
+    for (const el of modalCloses) {
+        el.addEventListener("click", () => {
+            for (const modalTarget of modalTargets) {
+                const targetId = (modalTarget as HTMLElement).dataset.target;
+                if (targetId) {
+                    const target = document.getElementById(targetId);
+                    if (target) {
+                        target.classList.remove("is-active");
                     }
                 }
-            });
-        }
+            }
+        });
     }
 };
 
