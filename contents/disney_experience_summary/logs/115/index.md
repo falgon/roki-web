@@ -2,7 +2,7 @@
 title: "オチェーアノの25周年コース、スーツの装いと久しぶりのビリーヴ"
 date: 2026-07-28
 instagram: "https://www.instagram.com/p/DbWA3kEE4uE/, https://www.instagram.com/p/DbXRRKCEyhq/, https://www.instagram.com/p/DbYFIs2kxae/"
-x: "https://x.com/p0nchi_v/status/2082040187698458850, https://x.com/p0nchi_v/status/2082091912585179464, https://x.com/p0nchi_v/status/2082093357556518962, https://x.com/p0nchi_v/status/2082094268701978891, https://x.com/p0nchi_v/status/2082115694892880180"
+x: "https://x.com/pnchiv/status/2082040187698458850, https://x.com/pnchiv/status/2082091912585179464, https://x.com/pnchiv/status/2082093357556518962, https://x.com/pnchiv/status/2082094268701978891, https://x.com/pnchiv/status/2082115694892880180"
 disney-tags: "DHM, TDS"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
 ai-generated-by: "gpt-5.6-luna"

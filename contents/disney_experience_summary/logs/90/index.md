@@ -2,7 +2,7 @@
 title: "ぽかぽか陽気のチックタックダイナーとリーナ・ベルの表情が残った数日"
 date: 2026-03-01
 instagram: "https://www.instagram.com/p/DVXdx5_k8OW/, https://www.instagram.com/p/DVavN0HkwHR/"
-x: "https://x.com/p0nchi_v/status/2028008323665256545, https://x.com/p0nchi_v/status/2028024235965476938, https://x.com/p0nchi_v/status/2028116812924371085"
+x: "https://x.com/pnchiv/status/2028008323665256545, https://x.com/pnchiv/status/2028024235965476938, https://x.com/pnchiv/status/2028116812924371085"
 disney-tags: "DAH"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
 ai-generated-by: "gpt-5.4"

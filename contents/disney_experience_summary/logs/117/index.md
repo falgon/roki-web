@@ -2,7 +2,7 @@
 title: "トイ・ストーリー5のスペシャルセットを味わった暑い日のドリマ"
 date: 2026-08-01
 instagram: "https://www.instagram.com/p/DbfkUHYE0QP/, https://www.instagram.com/p/Dbf5Rj-k3Kb/"
-x: "https://x.com/p0nchi_v/status/2083375865338184107, https://x.com/p0nchi_v/status/2083382774451544136, https://x.com/p0nchi_v/status/2083408875878076694, https://x.com/p0nchi_v/status/2083409086528508195, https://x.com/p0nchi_v/status/2083409665698984058, https://x.com/p0nchi_v/status/2083410529016848532, https://x.com/p0nchi_v/status/2083414828371333568, https://x.com/p0nchi_v/status/2083477318631407743"
+x: "https://x.com/pnchiv/status/2083375865338184107, https://x.com/pnchiv/status/2083382774451544136, https://x.com/pnchiv/status/2083408875878076694, https://x.com/pnchiv/status/2083409086528508195, https://x.com/pnchiv/status/2083409665698984058, https://x.com/pnchiv/status/2083410529016848532, https://x.com/pnchiv/status/2083414828371333568, https://x.com/pnchiv/status/2083477318631407743"
 disney-tags: "TDH, TDL"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
 ai-generated-by: "gpt-5.6-luna"

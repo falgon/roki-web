@@ -2,7 +2,7 @@
 title: "ハイピリオンラウンジにて Sunny Sunny Summer ケーキセット"
 date: 2025-07-08
 instagram: "https://www.instagram.com/p/DL71nFxTXFW/"
-x: "https://x.com/p0nchi_v/status/1942471154519925181"
+x: "https://x.com/pnchiv/status/1942471154519925181"
 disney-tags: "DAH"
 ---
 
