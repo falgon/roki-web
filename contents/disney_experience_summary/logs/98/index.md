@@ -2,7 +2,7 @@
 title: "TDH コンシェルジュ バルコニールーム 8407 で過ごす 2泊3日"
 date: 2026-05-06
 instagram: "https://www.instagram.com/p/DYG6tx6k8XZ/, https://www.instagram.com/p/DYIIUh0E554/, https://www.instagram.com/p/DYJEoSBE6K7/"
-x: "https://x.com/p0nchi_v/status/2051846084243452010, https://x.com/p0nchi_v/status/2051875118083952860, https://x.com/p0nchi_v/status/2051971377520107973, https://x.com/p0nchi_v/status/2052021162268655863, https://x.com/p0nchi_v/status/2052160302511477146, https://x.com/p0nchi_v/status/2052205913348690149, https://x.com/p0nchi_v/status/2053069042286809280"
+x: "https://x.com/pnchiv/status/2051846084243452010, https://x.com/pnchiv/status/2051875118083952860, https://x.com/pnchiv/status/2051971377520107973, https://x.com/pnchiv/status/2052021162268655863, https://x.com/pnchiv/status/2052160302511477146, https://x.com/pnchiv/status/2052205913348690149, https://x.com/pnchiv/status/2053069042286809280"
 disney-tags: "TDH"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
 ai-generated-by: "gpt-5.4-mini"

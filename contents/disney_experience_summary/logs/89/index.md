@@ -2,7 +2,7 @@
 title: "仕事終わりのシャーウッドでお気に入りの三品に出会った夜"
 date: 2026-02-26
 instagram: "https://www.instagram.com/ponchi.v/p/DVOfYlTEzzC/, https://www.instagram.com/ponchi.v/p/DVQZt9zE09M/"
-x: "https://x.com/p0nchi_v/status/2026996134263284038, https://x.com/p0nchi_v/status/2027004049061728505"
+x: "https://x.com/pnchiv/status/2026996134263284038, https://x.com/pnchiv/status/2027004049061728505"
 disney-tags: "TDH"
 ai-generated-by: "gpt-5.4"
 ---

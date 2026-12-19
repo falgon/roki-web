@@ -2,7 +2,7 @@
 title: "ミラコスタらしい装いで楽しむDハロ26、オチェのハロウィンブッフェとハバグリ"
 date: 2026-09-17
 instagram: "https://www.instagram.com/p/DdZKTVbk8zd/, https://www.instagram.com/p/DdaUyRrEzZM/"
-x: "https://x.com/p0nchi_v/status/2100458070484955639, https://x.com/p0nchi_v/status/2100511194406907921, https://x.com/p0nchi_v/status/2100523708469420081, https://x.com/p0nchi_v/status/2100550253145694601, https://x.com/p0nchi_v/status/2100605720454647940"
+x: "https://x.com/pnchiv/status/2100458070484955639, https://x.com/pnchiv/status/2100511194406907921, https://x.com/pnchiv/status/2100523708469420081, https://x.com/pnchiv/status/2100550253145694601, https://x.com/pnchiv/status/2100605720454647940"
 disney-tags: "DHM, TDS"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
 ai-generated-by: "gpt-5.6-luna"

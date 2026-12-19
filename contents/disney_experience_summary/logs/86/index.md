@@ -2,7 +2,7 @@
 title: "雪の舞浜を越えて味わったミニーのファンダーランドスペシャルセット"
 date: 2026-02-08
 instagram: "https://www.instagram.com/p/DUf-icPkwL3/?img_index=1"
-x: "https://x.com/p0nchi_v/status/2020305737084498392, https://x.com/p0nchi_v/status/2020335883938148621, https://x.com/p0nchi_v/status/2020369459018625397, https://x.com/p0nchi_v/status/2020371765105770992, https://x.com/p0nchi_v/status/2020373476608196795, https://x.com/p0nchi_v/status/2020382383082729837, https://x.com/p0nchi_v/status/2020464924175286359"
+x: "https://x.com/pnchiv/status/2020305737084498392, https://x.com/pnchiv/status/2020335883938148621, https://x.com/pnchiv/status/2020369459018625397, https://x.com/pnchiv/status/2020371765105770992, https://x.com/pnchiv/status/2020373476608196795, https://x.com/pnchiv/status/2020382383082729837, https://x.com/pnchiv/status/2020464924175286359"
 disney-tags: "TDH, TDL"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
 ai-generated-by: "Claude Sonnet 4.5"

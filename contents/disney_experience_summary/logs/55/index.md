@@ -2,7 +2,7 @@
 title: "イクスピアリで映画鑑賞とラプンツェルショートケーキ"
 date: 2025-08-22
 instagram: "https://www.instagram.com/p/DNxV0A_5jZg, https://www.instagram.com/p/DNzzoOJZhN7"
-x: "https://x.com/p0nchi_v/status/1959559043984589220, https://x.com/p0nchi_v/status/1959612220566122960"
+x: "https://x.com/pnchiv/status/1959559043984589220, https://x.com/pnchiv/status/1959612220566122960"
 disney-tags: "TDH"
 ai-generated-by: "Claude Sonnet 4.5"
 ---

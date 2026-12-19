@@ -2,7 +2,7 @@
 title: "カンナでシーズナル・ハーモニーと食後のハーブティー"
 date: 2026-05-28
 instagram: "https://www.instagram.com/p/DY6x8sKk4JA/"
-x: "https://x.com/p0nchi_v/status/2059948847724683268, https://x.com/p0nchi_v/status/2059952575517217204, https://x.com/p0nchi_v/status/2059958172417404977"
+x: "https://x.com/pnchiv/status/2059948847724683268, https://x.com/pnchiv/status/2059952575517217204, https://x.com/pnchiv/status/2059958172417404977"
 disney-tags: "TDH"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
 ai-generated-by: "gpt-5.4-mini"
