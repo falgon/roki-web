@@ -2,7 +2,7 @@
 title: "2026年新年初舞浜シェフミッキーとハイピリオンラウンジ"
 date: 2026-01-02
 instagram: "https://www.instagram.com/p/DTA13EMk0Dn/, https://www.instagram.com/p/DTCVXs1k3WT/"
-x: "https://x.com/p0nchi_v/status/2006906685051613276, https://x.com/p0nchi_v/status/2006983477632311722, https://x.com/p0nchi_v/status/2007002141878337665, https://x.com/p0nchi_v/status/2007017343348854985, https://x.com/p0nchi_v/status/2007072411540467743"
+x: "https://x.com/pnchiv/status/2006906685051613276, https://x.com/pnchiv/status/2006983477632311722, https://x.com/pnchiv/status/2007002141878337665, https://x.com/pnchiv/status/2007017343348854985, https://x.com/pnchiv/status/2007072411540467743"
 disney-tags: "DAH"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
 ai-generated-by: "Claude Sonnet 4.5"

@@ -1,7 +1,7 @@
 ---
 title: "ハイピリオンラウンジにてドナパルケーキセット"
 date: 2025-06-12
-x: "https://x.com/p0nchi_v/status/1933163173030641869"
+x: "https://x.com/pnchiv/status/1933163173030641869"
 disney-tags: "DAH"
 ---
 

@@ -2,7 +2,7 @@
 title: "舞浜へ向かい、3日ぶりのシェフミッキーへ"
 date: 2026-05-10
 instagram: "https://www.instagram.com/p/DYW-ZyhEzrd/"
-x: "https://x.com/p0nchi_v/status/2053358794378498447, https://x.com/p0nchi_v/status/2053400322161447383, https://x.com/p0nchi_v/status/2053413087479525486, https://x.com/p0nchi_v/status/2053435806522724848"
+x: "https://x.com/pnchiv/status/2053358794378498447, https://x.com/pnchiv/status/2053400322161447383, https://x.com/pnchiv/status/2053413087479525486, https://x.com/pnchiv/status/2053435806522724848"
 disney-tags: "DAH"
 images: "image-1.jpg, image-2.jpg"
 ai-generated-by: "gpt-5.4-mini"

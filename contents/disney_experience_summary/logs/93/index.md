@@ -2,7 +2,7 @@
 title: "TDHでヴァネロペのスペシャルセットとオルガンのひととき"
 date: 2026-04-05
 instagram: "https://www.instagram.com/p/DWwTT1ME-ST/, https://www.instagram.com/p/DWxfijjk2s0/"
-x: "https://x.com/p0nchi_v/status/2040710986181792159, https://x.com/p0nchi_v/status/2040711781694521386, https://x.com/p0nchi_v/status/2040961517538168894"
+x: "https://x.com/pnchiv/status/2040710986181792159, https://x.com/pnchiv/status/2040711781694521386, https://x.com/pnchiv/status/2040961517538168894"
 disney-tags: "TDH"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
 ai-generated-by: "gpt-5.4-mini"

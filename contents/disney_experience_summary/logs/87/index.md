@@ -2,7 +2,7 @@
 title: "ハイピリオン・ラウンジで味わったウィリーくんケーキの余韻"
 date: 2026-02-11
 instagram: "https://www.instagram.com/p/DUiP3IzEyqt/, https://www.instagram.com/p/DUn35Pfk8qX/"
-x: "https://x.com/p0nchi_v/status/2021438908916171021, https://x.com/p0nchi_v/status/2021594116472131683"
+x: "https://x.com/pnchiv/status/2021438908916171021, https://x.com/pnchiv/status/2021594116472131683"
 disney-tags: "DAH"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
 ai-generated-by: "Claude Sonnet 4.5"

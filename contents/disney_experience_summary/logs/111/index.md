@@ -1,7 +1,7 @@
 ---
 title: "雨のシャーウッドと DOI を巡った日"
 date: 2026-07-17
-x: "https://x.com/p0nchi_v/status/2077997404465545285, https://x.com/p0nchi_v/status/2078013827216732314, https://x.com/p0nchi_v/status/2078051720043884850, https://x.com/p0nchi_v/status/2078082578675056966, https://x.com/p0nchi_v/status/2078119050757173344"
+x: "https://x.com/pnchiv/status/2077997404465545285, https://x.com/pnchiv/status/2078013827216732314, https://x.com/pnchiv/status/2078051720043884850, https://x.com/pnchiv/status/2078082578675056966, https://x.com/pnchiv/status/2078119050757173344"
 instagram: "https://www.instagram.com/p/Da7OL7Zk8Lw/, https://www.instagram.com/p/Da9U7NNE5Lp/"
 disney-tags: "TDH, DOI"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
