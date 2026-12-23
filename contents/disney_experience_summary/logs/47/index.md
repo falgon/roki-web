@@ -1,7 +1,7 @@
 ---
 title: "ドリーマーズラウンジにてお気に入りのケーキセット"
 date: 2025-07-24
-x: "https://x.com/p0nchi_v/status/1948279880246059483"
+x: "https://x.com/pnchiv/status/1948279880246059483"
 disney-tags: "TDH"
 ai-generated-by: "Claude Sonnet 4.5"
 ---

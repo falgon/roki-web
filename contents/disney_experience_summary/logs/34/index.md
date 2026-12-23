@@ -2,7 +2,7 @@
 title: "ドリーマーズラウンジにてロールケーキ"
 date: 2025-06-13
 instagram: "https://www.instagram.com/p/DKz4Mc7zdY7/?img_index=1, https://www.instagram.com/p/DK1hm14Tr76/?img_index=1"
-x: "https://x.com/p0nchi_v/status/1933435913578951177"
+x: "https://x.com/pnchiv/status/1933435913578951177"
 disney-tags: "TDH"
 images: "image-1.jpg, image-2.jpg"
 ---

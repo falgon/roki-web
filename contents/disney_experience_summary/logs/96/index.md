@@ -2,7 +2,7 @@
 title: "オチェーアノとミラコスタで味わう Sparkling Jubilee"
 date: 2026-04-19
 instagram: "https://www.instagram.com/p/DXUOjozEwG2/, https://www.instagram.com/p/DXWRe2wky7r/, https://www.instagram.com/p/DXbWeUSE2eo/"
-x: "https://x.com/p0nchi_v/status/2045719427183005916, https://x.com/p0nchi_v/status/2045753001349136872, https://x.com/p0nchi_v/status/2045757761707991439, https://x.com/p0nchi_v/status/2045804448203837552, https://x.com/p0nchi_v/status/2045823775456088417, https://x.com/p0nchi_v/status/2046153720027918841, https://x.com/p0nchi_v/status/2046451690136859127"
+x: "https://x.com/pnchiv/status/2045719427183005916, https://x.com/pnchiv/status/2045753001349136872, https://x.com/pnchiv/status/2045757761707991439, https://x.com/pnchiv/status/2045804448203837552, https://x.com/pnchiv/status/2045823775456088417, https://x.com/pnchiv/status/2046153720027918841, https://x.com/pnchiv/status/2046451690136859127"
 disney-tags: "DHM, DAH"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
 ai-generated-by: "gpt-5.5"

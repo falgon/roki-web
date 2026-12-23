@@ -2,7 +2,7 @@
 title: "ディズニー・オン・アイス \"Magic in the Stars\" を鑑賞、シャーウッドガーデン「\"Sunny Sunny Summer\"ブッフェ」"
 date: 2025-07-27
 instagram: "https://www.instagram.com/p/DMnZyAoz8yG/"
-x: "https://x.com/p0nchi_v/status/1949394723304771704, https://x.com/p0nchi_v/status/1949443228572451208"
+x: "https://x.com/pnchiv/status/1949394723304771704, https://x.com/pnchiv/status/1949443228572451208"
 disney-tags: "DOI, TDH"
 images: "image-1.jpg, image-2.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "友人を舞浜へ誘った日、シャーウッドとドリーマーズラウンジ"
 date: 2026-07-20
-x: "https://x.com/p0nchi_v/status/2079093945376895333, https://x.com/p0nchi_v/status/2079142469397348521"
+x: "https://x.com/pnchiv/status/2079093945376895333, https://x.com/pnchiv/status/2079142469397348521"
 disney-tags: "TDH"
 ai-generated-by: "gpt-5.6-luna"
 ---
