@@ -2,7 +2,7 @@
 title: "フード＆ワイン・フェスティバルのティープログラム、FWFミッキーバウンド、グランパラディラウンジで過ごした数日"
 date: 2026-06-08
 instagram: "https://www.instagram.com/p/DZeHVzaE2uS/, https://www.instagram.com/p/DZgfCqgE0pH/, https://www.instagram.com/p/DZhrImME3yk/"
-x: "https://x.com/p0nchi_v/status/2063827771210789221, https://x.com/p0nchi_v/status/2063865450333978959, https://x.com/p0nchi_v/status/2063896469158183128, https://x.com/p0nchi_v/status/2063941862902415641, https://x.com/p0nchi_v/status/2063993747189403965, https://x.com/p0nchi_v/status/2063999893270929687, https://x.com/p0nchi_v/status/2064379835963806167"
+x: "https://x.com/pnchiv/status/2063827771210789221, https://x.com/pnchiv/status/2063865450333978959, https://x.com/pnchiv/status/2063896469158183128, https://x.com/pnchiv/status/2063941862902415641, https://x.com/pnchiv/status/2063993747189403965, https://x.com/pnchiv/status/2063999893270929687, https://x.com/pnchiv/status/2064379835963806167"
 disney-tags: "FSH, TDS"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
 ai-generated-by: "gpt-5.4-mini"

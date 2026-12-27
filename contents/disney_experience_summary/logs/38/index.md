@@ -2,7 +2,7 @@
 title: "ソロシェフミッキー"
 date: 2025-06-24
 instagram: "https://www.instagram.com/p/DLSLdC-zMoj/"
-x: "https://x.com/p0nchi_v/status/1937477971583074526"
+x: "https://x.com/pnchiv/status/1937477971583074526"
 disney-tags: "DAH"
 images: "image-1.jpg"
 ---

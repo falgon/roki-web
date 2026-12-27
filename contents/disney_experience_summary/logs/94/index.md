@@ -2,7 +2,7 @@
 title: "シャーウッドガーデンのヴァネロペブッフェと Sparkling Jubilee 初日"
 date: 2026-04-08
 instagram: "https://www.instagram.com/p/DW5L86FE0J0/, https://www.instagram.com/p/DW5y-AzE7MV/"
-x: "https://x.com/p0nchi_v/status/2041705887216365871, https://x.com/p0nchi_v/status/2041754502618083595, https://x.com/p0nchi_v/status/2041755850801610979, https://x.com/p0nchi_v/status/2041757206383882710, https://x.com/p0nchi_v/status/2041785082416132201, https://x.com/p0nchi_v/status/2041823739105702318, https://x.com/p0nchi_v/status/2041838778894184491, https://x.com/p0nchi_v/status/2042060519243497723, https://x.com/p0nchi_v/status/2042155478508302578"
+x: "https://x.com/pnchiv/status/2041705887216365871, https://x.com/pnchiv/status/2041754502618083595, https://x.com/pnchiv/status/2041755850801610979, https://x.com/pnchiv/status/2041757206383882710, https://x.com/pnchiv/status/2041785082416132201, https://x.com/pnchiv/status/2041823739105702318, https://x.com/pnchiv/status/2041838778894184491, https://x.com/pnchiv/status/2042060519243497723, https://x.com/pnchiv/status/2042155478508302578"
 disney-tags: "TDH, DHM"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
 ai-generated-by: "gpt-5.4-mini"

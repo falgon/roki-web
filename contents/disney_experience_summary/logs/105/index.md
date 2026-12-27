@@ -2,7 +2,7 @@
 title: "エンパイア・グリルで平日限定バーガーを味わい、アメトラを意識して過ごした"
 date: 2026-05-21
 instagram: "https://www.instagram.com/p/DYmf0Fck8Sl/, https://www.instagram.com/p/DYpMg9nkxBO/"
-x: "https://x.com/p0nchi_v/status/2057293106203295878, https://x.com/p0nchi_v/status/2057317506617143562, https://x.com/p0nchi_v/status/2057318365258260824, https://x.com/p0nchi_v/status/2057342093270692175, https://x.com/p0nchi_v/status/2057377504424599666, https://x.com/p0nchi_v/status/2057827448478458324"
+x: "https://x.com/pnchiv/status/2057293106203295878, https://x.com/pnchiv/status/2057317506617143562, https://x.com/pnchiv/status/2057318365258260824, https://x.com/pnchiv/status/2057342093270692175, https://x.com/pnchiv/status/2057377504424599666, https://x.com/pnchiv/status/2057827448478458324"
 disney-tags: "DAH"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
 ai-generated-by: "gpt-5.4-mini"

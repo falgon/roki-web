@@ -2,7 +2,7 @@
 title: "アンバサダーホテルで味わったトロピカルなおやつ"
 date: 2026-06-01
 instagram: "https://www.instagram.com/p/DZEr0Ahkzvu/"
-x: "https://x.com/p0nchi_v/status/2061410509463982187"
+x: "https://x.com/pnchiv/status/2061410509463982187"
 disney-tags: "DAH"
 images: "image-1.jpg"
 ai-generated-by: "gpt-5.4-mini"

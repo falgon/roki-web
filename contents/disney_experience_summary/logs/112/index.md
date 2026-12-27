@@ -1,7 +1,7 @@
 ---
 title: "ハイピの弟子ケーキとすっきり味のスペシャルケーキセット"
 date: 2026-07-18
-x: "https://x.com/p0nchi_v/status/2078350025198084606, https://x.com/p0nchi_v/status/2082453093095203117"
+x: "https://x.com/pnchiv/status/2078350025198084606, https://x.com/pnchiv/status/2082453093095203117"
 instagram: "https://www.instagram.com/p/Da-SIORk4xf/"
 disney-tags: "DAH"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"

@@ -2,7 +2,7 @@
 title: "カンナで米沢牛といくらのココットご飯に言葉を失った日"
 date: 2026-03-07
 instagram: "https://www.instagram.com/p/DVl2kCME_8D/, https://www.instagram.com/p/DVnCK9uEwyx/"
-x: "https://x.com/p0nchi_v/status/2030193753311551932, https://x.com/p0nchi_v/status/2030537955585229037"
+x: "https://x.com/pnchiv/status/2030193753311551932, https://x.com/pnchiv/status/2030537955585229037"
 disney-tags: "TDH"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
 ai-generated-by: "gpt-5.4"

@@ -2,7 +2,7 @@
 title: "ドリーマーズラウンジ オーロラ『ワンス・アポン・ア・ドリームセット』とTDH滞在"
 date: 2025-12-26
 instagram: "https://www.instagram.com/p/DS30pMsk_Ft/, https://www.instagram.com/p/DS4Pl0-k7aB/"
-x: "https://x.com/p0nchi_v/status/2004802667827396646, https://x.com/p0nchi_v/status/2004806121970962620, https://x.com/p0nchi_v/status/2004835374359871678, https://x.com/p0nchi_v/status/2004861018888175921, https://x.com/p0nchi_v/status/2005581452948500921"
+x: "https://x.com/pnchiv/status/2004802667827396646, https://x.com/pnchiv/status/2004806121970962620, https://x.com/pnchiv/status/2004835374359871678, https://x.com/pnchiv/status/2004861018888175921, https://x.com/pnchiv/status/2005581452948500921"
 disney-tags: "TDH"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
 ai-generated-by: "Claude Sonnet 4.5"

@@ -2,7 +2,7 @@
 title: "仕事終わりのシェフ・ミッキーで動画を見せた日"
 date: 2026-07-21
 instagram: "https://www.instagram.com/p/DbDwu6RE7pO/"
-x: "https://x.com/p0nchi_v/status/2079551463710417374"
+x: "https://x.com/pnchiv/status/2079551463710417374"
 disney-tags: "DAH"
 images: "image-1.jpg, image-2.jpg"
 ai-generated-by: "gpt-5.6-luna"

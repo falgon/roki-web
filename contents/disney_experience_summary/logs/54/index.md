@@ -2,7 +2,7 @@
 title: "突然の舞浜でモアナケーキとラプスペドリ"
 date: 2025-08-21
 instagram: "https://www.instagram.com/p/DNouX1mz0UL, https://www.instagram.com/p/DNqEzdzT57H"
-x: "https://x.com/p0nchi_v/status/1958432621790388479"
+x: "https://x.com/pnchiv/status/1958432621790388479"
 disney-tags: "TDH"
 ai-generated-by: "Claude Sonnet 4.5"
 ---

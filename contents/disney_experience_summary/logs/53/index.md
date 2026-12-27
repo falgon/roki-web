@@ -2,7 +2,7 @@
 title: "シルクロードガーデンで酸味の効いた料理を一人で堪能"
 date: 2025-08-18
 instagram: ""
-x: "https://x.com/p0nchi_v/status/1957299148711157829"
+x: "https://x.com/pnchiv/status/1957299148711157829"
 disney-tags: "DHM"
 ai-generated-by: "Claude Sonnet 4.5"
 ---

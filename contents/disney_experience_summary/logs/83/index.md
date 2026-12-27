@@ -2,7 +2,7 @@
 title: "2026年初シルクロードガーデンでコーンスープと酢豚"
 date: 2026-01-15
 instagram: "https://www.instagram.com/p/DTet1wGEwaY/"
-x: "https://x.com/p0nchi_v/status/2010288608197173704, https://x.com/p0nchi_v/status/2011460626737250743"
+x: "https://x.com/pnchiv/status/2010288608197173704, https://x.com/pnchiv/status/2011460626737250743"
 disney-tags: "DHM"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
 ai-generated-by: "Claude Sonnet 4.5"

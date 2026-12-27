@@ -2,7 +2,7 @@
 title: "チックタックダイナーとハイピリオンラウンジでキャストさんとの温かい交流"
 date: 2026-01-18
 instagram: "https://www.instagram.com/p/DTptQlsE7f_/"
-x: "https://x.com/p0nchi_v/status/2012773248904450552, https://x.com/p0nchi_v/status/2012794046222086439"
+x: "https://x.com/pnchiv/status/2012773248904450552, https://x.com/pnchiv/status/2012794046222086439"
 disney-tags: "DAH"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
 ai-generated-by: "Claude Sonnet 4.5"

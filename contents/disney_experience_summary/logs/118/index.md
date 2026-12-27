@@ -1,7 +1,7 @@
 ---
 title: "ドリーマーズラウンジで Hello Hello Summer スペシャルセットを味わう"
 date: 2026-08-30
-x: "https://x.com/p0nchi_v/status/2093944344428576785, https://x.com/p0nchi_v/status/2093944680174215168, https://x.com/p0nchi_v/status/2093945807540302117, https://x.com/p0nchi_v/status/2094035385160810761"
+x: "https://x.com/pnchiv/status/2093944344428576785, https://x.com/pnchiv/status/2093944680174215168, https://x.com/pnchiv/status/2093945807540302117, https://x.com/pnchiv/status/2094035385160810761"
 instagram: "https://www.instagram.com/p/DcxkNGAk7a6/, https://www.instagram.com/p/DcyEigqE_Qn/"
 disney-tags: "TDH"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"

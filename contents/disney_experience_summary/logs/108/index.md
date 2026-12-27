@@ -2,7 +2,7 @@
 title: "TDRトラックに始まり、開業2年目のグランパラディラウンジとFSレストランで過ごした数日"
 date: 2026-06-07
 instagram: "https://www.instagram.com/p/DZWOFcwE9rm/, https://www.instagram.com/p/DZaE65lkx7U/"
-x: "https://x.com/p0nchi_v/status/2063451361161941130, https://x.com/p0nchi_v/status/2063533397134434366, https://x.com/p0nchi_v/status/2063548452890669470, https://x.com/p0nchi_v/status/2063566799921467535, https://x.com/p0nchi_v/status/2063591429113602243, https://x.com/p0nchi_v/status/2063665828105798114"
+x: "https://x.com/pnchiv/status/2063451361161941130, https://x.com/pnchiv/status/2063533397134434366, https://x.com/pnchiv/status/2063548452890669470, https://x.com/pnchiv/status/2063566799921467535, https://x.com/pnchiv/status/2063591429113602243, https://x.com/pnchiv/status/2063665828105798114"
 disney-tags: "FSH, TDS"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
 ai-generated-by: "gpt-5.4-mini"

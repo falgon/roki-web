@@ -2,7 +2,7 @@
 title: "ドリーマーズラウンジにてジャスミンのワンス・アポン・ア・ドリームセット"
 date: 2025-07-02
 instagram: "https://www.instagram.com/p/DLkfIpDTWD0/"
-x: "https://x.com/p0nchi_v/status/1940030239759102238"
+x: "https://x.com/pnchiv/status/1940030239759102238"
 disney-tags: "TDH"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
 ---

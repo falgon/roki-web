@@ -13,7 +13,7 @@ describe("Disney Experience Summary social links", () => {
         const links = Array.from(page.querySelectorAll(".profile-section .sns-links a"));
         expect(links.map((link) => link.getAttribute("href"))).toEqual([
             "/",
-            "https://x.com/p0nchi_v",
+            "https://x.com/pnchiv",
             "https://www.instagram.com/ponchi.v/",
             "https://www.tiktok.com/@ponchi.v",
         ]);

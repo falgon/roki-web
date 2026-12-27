@@ -2,7 +2,7 @@
 title: "海老担々麺と蟹リゾット、そしてコーデで巡った舞浜の数日"
 date: 2026-02-15
 instagram: "https://www.instagram.com/p/DUzsuGiE6R4/, https://www.instagram.com/p/DU0siX9kzlr/, https://www.instagram.com/p/DU25w1iE77U/, https://www.instagram.com/p/DU53NtCk32i/"
-x: "https://x.com/p0nchi_v/status/2022876780701594039, https://x.com/p0nchi_v/status/2022885336838558111, https://x.com/p0nchi_v/status/2022964042487447853, https://x.com/p0nchi_v/status/2023007026130149736, https://x.com/p0nchi_v/status/2023350713250902247"
+x: "https://x.com/pnchiv/status/2022876780701594039, https://x.com/pnchiv/status/2022885336838558111, https://x.com/pnchiv/status/2022964042487447853, https://x.com/pnchiv/status/2023007026130149736, https://x.com/pnchiv/status/2023350713250902247"
 disney-tags: "DHM, TDL, TDS"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
 ai-generated-by: "gpt-5.3-codex"

@@ -2,7 +2,7 @@
 title: "FSH から海イン、グランパラディラウンジとリーナベルを楽しんだ数日"
 date: 2026-05-07
 instagram: "https://www.instagram.com/p/DYRzfe9k_pf/, https://www.instagram.com/p/DYTMKfVE1IQ/, https://www.instagram.com/p/DYUKAyrk2n0/"
-x: "https://x.com/p0nchi_v/status/2052533002706764229, https://x.com/p0nchi_v/status/2052540345414713644, https://x.com/p0nchi_v/status/2052556702265057498, https://x.com/p0nchi_v/status/2052609667898208697, https://x.com/p0nchi_v/status/2052643813454499996, https://x.com/p0nchi_v/status/2052711429518795147, https://x.com/p0nchi_v/status/2052749981355040973, https://x.com/p0nchi_v/status/2055076514534998354"
+x: "https://x.com/pnchiv/status/2052533002706764229, https://x.com/pnchiv/status/2052540345414713644, https://x.com/pnchiv/status/2052556702265057498, https://x.com/pnchiv/status/2052609667898208697, https://x.com/pnchiv/status/2052643813454499996, https://x.com/pnchiv/status/2052711429518795147, https://x.com/pnchiv/status/2052749981355040973, https://x.com/pnchiv/status/2055076514534998354"
 disney-tags: "FSH, TDS"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
 ai-generated-by: "gpt-5.4-mini"

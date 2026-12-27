@@ -2,7 +2,7 @@
 title: "久しぶりのシルクロードガーデンで XO を味わう"
 date: 2026-05-17
 instagram: "https://www.instagram.com/p/DYdfX79E__U/"
-x: "https://x.com/p0nchi_v/status/2055927351209533525, https://x.com/p0nchi_v/status/2055993022488420517"
+x: "https://x.com/pnchiv/status/2055927351209533525, https://x.com/pnchiv/status/2055993022488420517"
 disney-tags: "DHM"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
 ai-generated-by: "gpt-5.4-mini"

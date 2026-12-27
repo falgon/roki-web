@@ -2,7 +2,7 @@
 title: "チックタックダイナーにてランチ、シルクロードガーデンにてディナー"
 date: 2025-06-15
 instagram: "https://www.instagram.com/p/DK6z5CTz4IY/?img_index=1"
-x: "https://x.com/p0nchi_v/status/1933804439422579042, https://x.com/p0nchi_v/status/1933894580145193218"
+x: "https://x.com/pnchiv/status/1933804439422579042, https://x.com/pnchiv/status/1933894580145193218"
 disney-tags: "DHM, DAH"
 ---
 

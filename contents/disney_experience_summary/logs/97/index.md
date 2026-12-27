@@ -2,7 +2,7 @@
 title: "30歳最後のシェフミッキーとゲスコンミッキー"
 date: 2026-04-23
 instagram: "https://www.instagram.com/p/DXeQUkqE2VQ/"
-x: "https://x.com/p0nchi_v/status/2047209866574668179, https://x.com/p0nchi_v/status/2047238878713827700, https://x.com/p0nchi_v/status/2047244119844819175, https://x.com/p0nchi_v/status/2047325618568831415"
+x: "https://x.com/pnchiv/status/2047209866574668179, https://x.com/pnchiv/status/2047238878713827700, https://x.com/pnchiv/status/2047244119844819175, https://x.com/pnchiv/status/2047325618568831415"
 disney-tags: "DAH"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
 ai-generated-by: "gpt-5.5"

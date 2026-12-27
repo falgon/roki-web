@@ -2,7 +2,7 @@
 title: "FSH ペアリングランチと TDH ルームサービス、キャストさんとの再会"
 date: 2026-05-07
 instagram: "https://www.instagram.com/p/DYJpI_mEziu/, https://www.instagram.com/p/DYLW7ysk3g-/, https://www.instagram.com/p/DYMhzKxE2hr/, https://www.instagram.com/p/DYN7zMYE4uf/, https://www.instagram.com/p/DYPAcEhE46g/, https://www.instagram.com/p/DYQnck0EwdN/"
-x: "https://x.com/p0nchi_v/status/2052205913348690149, https://x.com/p0nchi_v/status/2052209950529876015, https://x.com/p0nchi_v/status/2052241036509069643, https://x.com/p0nchi_v/status/2052250378058760355, https://x.com/p0nchi_v/status/2052277304001548798, https://x.com/p0nchi_v/status/2052278513265521119, https://x.com/p0nchi_v/status/2052523285829886285, https://x.com/p0nchi_v/status/2053477540342415532, https://x.com/p0nchi_v/status/2053783584776024409, https://x.com/p0nchi_v/status/2054159612677632338, https://x.com/p0nchi_v/status/2055622617097539925"
+x: "https://x.com/pnchiv/status/2052205913348690149, https://x.com/pnchiv/status/2052209950529876015, https://x.com/pnchiv/status/2052241036509069643, https://x.com/pnchiv/status/2052250378058760355, https://x.com/pnchiv/status/2052277304001548798, https://x.com/pnchiv/status/2052278513265521119, https://x.com/pnchiv/status/2052523285829886285, https://x.com/pnchiv/status/2053477540342415532, https://x.com/pnchiv/status/2053783584776024409, https://x.com/pnchiv/status/2054159612677632338, https://x.com/pnchiv/status/2055622617097539925"
 disney-tags: "FSH, TDH, TDL, TDS"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
 ai-generated-by: "gpt-5.4-mini"

@@ -2,7 +2,7 @@
 title: "カンナの鮪ココットご飯とサングラス気分のバカンスリーナベル"
 date: 2026-04-18
 instagram: "https://www.instagram.com/p/DXRlOFik43b/, https://www.instagram.com/p/DXSypcLE2O0/"
-x: "https://x.com/p0nchi_v/status/2045346665302024203, https://x.com/p0nchi_v/status/2045363193313468765, https://x.com/p0nchi_v/status/2045385073458090153, https://x.com/p0nchi_v/status/2045429683513332130, https://x.com/p0nchi_v/status/2045532073923105036"
+x: "https://x.com/pnchiv/status/2045346665302024203, https://x.com/pnchiv/status/2045363193313468765, https://x.com/pnchiv/status/2045385073458090153, https://x.com/pnchiv/status/2045429683513332130, https://x.com/pnchiv/status/2045532073923105036"
 disney-tags: "TDH"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
 ai-generated-by: "gpt-5.5"

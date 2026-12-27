@@ -2,7 +2,7 @@
 title: "アナ雪グッズお迎えとハイピリオンラウンジの裏メニュー"
 date: 2025-08-24
 instagram: "https://www.instagram.com/p/DN0xWbA5n89"
-x: "https://x.com/p0nchi_v/status/1960183084348780593, https://x.com/p0nchi_v/status/1960202749683126284"
+x: "https://x.com/pnchiv/status/1960183084348780593, https://x.com/pnchiv/status/1960202749683126284"
 disney-tags: "DAH"
 ai-generated-by: "Claude Sonnet 4.5"
 ---

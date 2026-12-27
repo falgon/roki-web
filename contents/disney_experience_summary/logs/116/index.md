@@ -2,7 +2,7 @@
 title: "本日もドリマへ、リーナベルと一緒"
 date: 2026-07-30
 instagram: "https://www.instagram.com/p/Dba3vybk-nM/"
-x: "https://x.com/p0nchi_v/status/2082780445192888370"
+x: "https://x.com/pnchiv/status/2082780445192888370"
 disney-tags: "TDH, TDL"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
 ai-generated-by: "gpt-5.6-luna"

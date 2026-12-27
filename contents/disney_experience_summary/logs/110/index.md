@@ -2,7 +2,7 @@
 title: "平日の東京ディズニーランドで冷製ガンボとミッキーワッフル、キャラクターを楽しんだ数日"
 date: 2026-06-22
 instagram: "https://www.instagram.com/p/DZ6ukLXE7JQ/, https://www.instagram.com/p/DZ8wxQuk_k-/, https://www.instagram.com/p/DZ9uoVmG2dO/"
-x: "https://x.com/p0nchi_v/status/2068893610674954488, https://x.com/p0nchi_v/status/2068945545809506387, https://x.com/p0nchi_v/status/2069041238763065752, https://x.com/p0nchi_v/status/2069355831536271857"
+x: "https://x.com/pnchiv/status/2068893610674954488, https://x.com/pnchiv/status/2068945545809506387, https://x.com/pnchiv/status/2069041238763065752, https://x.com/pnchiv/status/2069355831536271857"
 disney-tags: "TDL"
 images: "image-1.jpg, image-2.jpg, image-3.jpg"
 ai-generated-by: "gpt-5.4-mini"
